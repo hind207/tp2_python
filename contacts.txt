@@ -1,0 +1,14 @@
+Ait Ali 0611111111
+Sara 0622222222
+Omar 0633333333Ait Ali,C:\Users\poste\AppData\Local\Programs\Python\Python314\python.exe c:/Users/poste/Desktop/tp2-python/ex4.py
+C:\Users\poste\AppData\Local\Programs\Python\Python314\python.exe c:/Users/poste/Desktop/tp2-python/ex4.py,C:\Users\poste\AppData\Local\Programs\Python\Python314\python.exe c:/Users/poste/Desktop/tp2-python/ex4.py
+C:\Users\poste\AppData\Local\Programs\Python\Python314\python.exe c:/Users/poste/Desktop/tp2-python/ex4.py,C:\Users\poste\AppData\Local\Programs\Python\Python314\python.exe c:/Users/poste/Desktop/tp2-python/ex4.py
+Ait Ali,0602010301
+HIND,0610192777
+ISMAIL,0601020310
+Ait Ali,0612345678
+Hind,0610192777
+farah,0624274280
+Ait Ali,0611111111
+Sara,0622222222
+hind,0610192777

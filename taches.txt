@@ -1,0 +1,3 @@
+tp2 python,5 exrecices,fin
+ex5,ajout et afficher des taches,finir
+ee,ooo,pp
